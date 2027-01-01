@@ -1,3 +1,4 @@
+// entries are ordered oldest to newest; only the year was recorded for these dates.
 window.timelineEntries2024 = [
 
     {"date":"2024","title":"Life is Strange Remastered","text":"","media":[]},

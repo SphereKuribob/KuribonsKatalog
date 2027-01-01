@@ -1,5 +1,6 @@
 const homeMusicButtons = [...document.querySelectorAll(".home-music-button")];
 const homeAudio = new Audio("src/audio/crashHOME.mp3");
+// both buttons control one audio element so their labels stay in sync.
 let playbackRequest = 0;
 
 homeAudio.preload = "none";

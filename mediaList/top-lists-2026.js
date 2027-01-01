@@ -1,4 +1,5 @@
-// Standalone top-five lists for the 2026 tab; these are not timeline entries.
+// source thread: https://bsky.app/profile/spherekuribon.bsky.social/post/3n5vnhvile223
+// these lists stay separate from the dated 2026 timeline entries.
 window.topFiveLists2026 = [
     {
         "title": "Top 5 Games of 2026",

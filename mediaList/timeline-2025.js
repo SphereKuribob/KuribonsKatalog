@@ -1,4 +1,5 @@
-// 2025 timeline entries from oldest to newest; dates use the post author's local Eastern calendar day.
+// source thread: https://bsky.app/profile/spherekuribon.bsky.social/post/3lesp76lboc2k
+// entries run oldest to newest; dates use the post author's eastern calendar day.
 window.timelineEntries2025 = [
     {
         "date": "2025-01-02",

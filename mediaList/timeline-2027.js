@@ -1,4 +1,5 @@
-// 2027 entries are listed newest to oldest; dates use the post author's local Eastern calendar day.
+// source thread: https://bsky.app/profile/spherekuribon.bsky.social/post/3n62vnpxci22i
+// entries run newest to oldest; dates use the post author's eastern calendar day.
 window.timelineEntries2027 = [
     {
         "date": "2027-01-01",

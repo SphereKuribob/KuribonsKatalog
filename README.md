@@ -1,13 +1,18 @@
 # KuribonsKatalog
-A personal website about me
 
-Code is probably super messy because I haven't done actual web design in a while so I was just doing stuff
+A personal website for my media lists, speedruns, YouTube channel, and interests.
 
-It has 4 main pages
+## pages
 
-YouTube: shows my top videos on my channel and links you there
-Media Lists: Collection of all my media lists in a timeline format
-Speedrun: Show cases my top runs and links my SRC page
-Interests: Displays all my interests
+- **YouTube:** a page for highlighting videos from my channel.
+- **Media Lists:** dated timelines for the media I want to keep track of.
+- **Speedrun:** my current personal-best runs, grouped by placement.
+- **Interests:** a place for the things I'm interested in.
 
-Currently the Media List page is the only one done, other 3 are WIP, may take a while since its a lot of writing
+The media list and speedrun pages are in use. The YouTube and interests pages are still works in progress.
+
+## code notes
+
+- Keep changes focused and preserve existing behavior unless a change is requested.
+- Write code comments in lowercase. Add them for non-obvious decisions, not routine code.
+- If code or data is reused from an outside source, include its URL in a nearby comment.
