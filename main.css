@@ -1,0 +1,222 @@
+@font-face {
+    font-family: "Evershore";
+    src: url("src/fonts/evershore-font/EvershoreRegular-ZpDJl.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap;
+}
+
+.site-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background-color: #160f16;
+}
+
+.site-background img,
+.site-background video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.site-background img {
+    z-index: 0;
+}
+
+.site-background video {
+    z-index: 1;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
+    color: #e7d8e9;
+    font-family: "Evershore", "Old English Text MT", fantasy;
+}
+
+.site-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    padding: clamp(3.75rem, 8vh, 5rem) 1rem 0;
+}
+
+.home-return {
+    position: absolute;
+    top: 0.75rem;
+    left: clamp(0.75rem, 2vw, 1.5rem);
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.5rem;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid #e8c1d9;
+    background: rgba(25, 16, 25, 0.72);
+    color: #f0c5ef;
+    font: inherit;
+    text-decoration: none;
+}
+
+.home-return:hover,
+.home-return:focus-visible {
+    background: rgba(120, 61, 112, 0.9);
+}
+
+.site-header h1 {
+    max-width: 100%;
+    margin: 0;
+    padding: 0.75rem 1.25rem;
+    border: 2px solid #e8c1d9;
+    background: rgba(82, 38, 76, 0.68);
+    color: #f0c5ef;
+    font-size: clamp(1.6rem, 3.5vw, 2.8rem);
+    text-align: center;
+}
+
+.homeContent {
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: min(94%, 64rem);
+    margin: clamp(1rem, 3vh, 2rem) auto;
+    padding: clamp(1rem, 3vh, 2rem) clamp(1.25rem, 4vw, 3rem);
+    border: 2px solid #e8c1d9;
+    background: rgba(82, 38, 76, 0.68);
+    text-align: center;
+}
+
+.home-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.25rem, 0.8vh, 0.65rem);
+}
+
+.home-intro img {
+    display: block;
+    width: clamp(8rem, 24vh, 18rem);
+    max-width: 100%;
+    height: auto;
+    margin-top: clamp(0.5rem, 1.5vh, 1rem);
+}
+
+.homeContent h2 {
+    margin: 0;
+    color: #e0b0ed;
+    font-size: clamp(1.8rem, 5vh, 3.8rem);
+}
+
+.homeContent p {
+    margin: 0;
+    color: #e7d8e9;
+    font-size: clamp(1.15rem, 2.8vh, 2.1rem);
+}
+
+.homeContent h3 {
+    margin: 0;
+    color: #c990dc;
+    font-size: clamp(1.25rem, 3.5vh, 2.5rem);
+}
+
+.home-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.home-links button,
+.home-links .home-link {
+    box-sizing: border-box;
+    display: inline-block;
+    padding: clamp(0.65rem, 2vh, 1.25rem) clamp(1rem, 2.5vw, 2rem);
+    border: 1px solid #e8c1d9;
+    background: rgba(25, 16, 25, 0.45);
+    color: inherit;
+    font: inherit;
+    font-size: clamp(1rem, 2.5vh, 1.6rem);
+    text-decoration: none;
+}
+
+.home-links button {
+    cursor: pointer;
+}
+
+.home-links .home-link:hover,
+.home-links .home-link:focus-visible,
+.home-links button:hover,
+.home-links button:focus-visible {
+    background: rgba(120, 61, 112, 0.72);
+}
+
+.home-music-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid #e8c1d9;
+    background: rgba(25, 16, 25, 0.88);
+    color: #e7d8e9;
+    font: inherit;
+    cursor: pointer;
+}
+
+.home-music-button:hover:not(:disabled),
+.home-music-button:focus-visible {
+    background: rgba(120, 61, 112, 0.9);
+    color: #f0c5ef;
+}
+
+.home-music-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.home-music-top {
+    position: absolute;
+    top: 0.75rem;
+    left: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.home-music-floating {
+    position: fixed;
+    left: 1rem;
+    bottom: 1rem;
+    z-index: 3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-background video {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .home-music-button {
+        padding: 0.3rem 0.45rem;
+        font-size: 0.75rem;
+    }
+
+    .home-music-top {
+        top: 0.5rem;
+        left: 0.5rem;
+    }
+
+    .home-music-floating {
+        left: 0.5rem;
+        bottom: 0.5rem;
+    }
+}

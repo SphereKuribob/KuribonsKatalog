@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="A year-by-year timeline of media from Kuribon's Catalog.">
+        <title>Media Lists | Kuribon's Catalog</title>
+        <link rel="stylesheet" href="../main.css">
+        <link rel="stylesheet" href="media-list.css">
+        <script src="timeline-2024.js" defer></script>
+        <script src="timeline-2025.js" defer></script>
+        <script src="timeline-2026.js" defer></script>
+        <script src="timeline-2027.js" defer></script>
+        <script src="timeline-intros.js" defer></script>
+        <script src="top-lists-2026.js" defer></script>
+        <script src="media-list.js" defer></script>
+    </head>
+    <body>
+        <div class="site-background" aria-hidden="true">
+            <img src="../src/siteBackUp.png" alt="">
+            <video autoplay muted loop playsinline poster="../src/siteBackUp.png">
+                <source src="../src/siteBG.mp4" type="video/mp4">
+            </video>
+        </div>
+        <header class="site-header" id="pageTop">
+            <a class="home-return" href="../index.html" aria-label="Return to the home page">Home</a>
+            <h1>Media Lists</h1>
+        </header>
+        <main class="pageContent">
+            <div class="year-context" id="yearContext" hidden></div>
+            <h2>Media Timeline</h2>
+            <nav class="year-tabs" aria-label="Timeline years" id="yearTabs"></nav>
+            <section class="year-introduction-text" id="yearIntroductionText" aria-label="Year introduction" hidden></section>
+            <nav class="month-nav" aria-label="Jump to first entry in month" id="monthNav" hidden></nav>
+            <div id="timelinePanels"></div>
+        </main>
+        <nav class="page-nav" aria-label="Main navigation">
+            <a href="../index.html">Back to home</a>
+        </nav>
+        <div class="year-floating-controls" id="yearFloatingControls" hidden>
+            <a class="year-home-button" href="../index.html" aria-label="Return to the home page">Home</a>
+            <div class="year-floating-music" id="yearFloatingMusic"></div>
+        </div>
+        <a class="back-to-top" href="#pageTop">Back to top</a>
+    </body>
+</html>
