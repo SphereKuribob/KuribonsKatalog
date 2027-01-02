@@ -1,5 +1,5 @@
 // source thread: https://bsky.app/profile/spherekuribon.bsky.social/post/3n62vnpxci22i
-// entries run newest to oldest; dates use the post author's eastern calendar day.
+// entries run newest to oldest; dates use est
 window.timelineEntries2027 = [
     {
         "date": "2027-01-01",

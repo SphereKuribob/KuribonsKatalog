@@ -240,7 +240,7 @@ function createYearContext(year) {
     const controls = document.createDocumentFragment();
     const floatingMusic = document.createElement("div");
     floatingMusic.className = "year-floating-music";
-    // both visible buttons control one track so their labels stay in sync.
+    // both visible buttons control one track so their labels stay in sync
     const musicButtons = [];
 
     const audio = document.createElement("audio");

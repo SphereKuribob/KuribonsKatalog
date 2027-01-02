@@ -61,7 +61,7 @@ function createRunCard(run) {
     const embedUrl = videoId
         ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}`
         : null;
-    // file previews use clickable thumbnails because youtube rejects file-origin embeds.
+    // file previews use clickable thumbnails because youtube rejects file-origin embeds
     const useEmbed = Boolean(embedUrl) && window.location.protocol !== "file:";
     const video = useEmbed
         ? document.createElement("iframe")
